@@ -1,5 +1,11 @@
 # PXRD-CompleteSetBench
 
+> **Project lineage:** this repository is the predecessor of
+> [NaturalPhaseBench](https://github.com/NSNJ1/naturalphasebench). The new
+> project has a redefined complete-phase-set contract, source-access map and
+> public `v0.1.0` release. The historical `v0.8.0` artifacts here remain
+> available and are not rewritten.
+
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB.svg)](https://www.python.org/)
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-yellow.svg)](LICENSE)
 [![Data license: CC BY 4.0](https://img.shields.io/badge/data-CC--BY--4.0-lightgrey.svg)](LICENSE-DATA)
